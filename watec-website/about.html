@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About | WATEC Industry</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="logo"></span><span>WATEC <span style="color:var(--muted)">Industry</span></span></a>
+      <nav class="menu" data-menu data-nav>
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+      </nav>
+      <button class="hamburger" data-hamburger aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h2>About WATEC Industry</h2>
+      <p class="lead">
+        WATEC Industry delivers industrial engineering and water system solutions with strong documentation,
+        quality controls, and a focus on long-term operational stability.
+      </p>
+
+      <div class="split">
+        <div class="card">
+          <h3>Mission</h3>
+          <p>Provide practical, compliant solutions that improve performance, reduce downtime, and support sustainable operations.</p>
+          <h3 style="margin-top:14px">Values</h3>
+          <div class="badges">
+            <span class="badge">Safety</span>
+            <span class="badge">Quality</span>
+            <span class="badge">Integrity</span>
+            <span class="badge">Customer Focus</span>
+            <span class="badge">Continuous Improvement</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>What makes us different</h3>
+          <ul class="list">
+            <li><strong>Engineering-first:</strong> solid sizing & documentation</li>
+            <li><strong>On-site reality:</strong> solutions that fit constraints</li>
+            <li><strong>Clear handover:</strong> tests, reports, manuals</li>
+            <li><strong>Support:</strong> maintenance planning & spare parts</li>
+          </ul>
+          <div style="margin-top:12px">
+            <a class="btn" href="contact.html">Talk to us →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand"><span class="logo"></span><span>WATEC Industry</span></div>
+        <p class="small">© <span id="year"></span> WATEC Industry.</p>
+      </div>
+      <div class="links">
+        <a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | WATEC Industry</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="logo"></span><span>WATEC <span style="color:var(--muted)">Industry</span></span></a>
+      <nav class="menu" data-menu data-nav>
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+      </nav>
+      <button class="hamburger" data-hamburger aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="lead">Tell us what you need and we’ll respond quickly with next steps.</p>
+
+      <div class="split">
+        <div class="card">
+          <h3>Send a message</h3>
+
+          <!-- Option 1: Works immediately with Formspree (replace YOUR_FORM_ID) -->
+          <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-row">
+              <input class="input" name="name" placeholder="Your name" required />
+              <input class="input" name="email" type="email" placeholder="Email" required />
+            </div>
+            <input class="input" name="subject" placeholder="Subject" />
+            <textarea class="input" name="message" placeholder="Describe your request..." required></textarea>
+            <button class="btn" type="submit">Send Message →</button>
+            <p class="small" style="color:var(--muted);margin:0">
+              To make this form work, create a free Formspree form and replace <strong>YOUR_FORM_ID</strong>.
+            </p>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Details</h3>
+          <ul class="list">
+            <li><strong>Email:</strong> info@watecindustry.com</li>
+            <li><strong>Phone:</strong> +213 XX XX XX XX</li>
+            <li><strong>Location:</strong> (Add your city + address)</li>
+            <li><strong>Hours:</strong> Sun–Thu, 09:00–17:00</li>
+          </ul>
+
+          <div style="margin-top:14px">
+            <a class="btn secondary" href="https://wa.me/213000000000" target="_blank" rel="noreferrer">WhatsApp →</a>
+          </div>
+
+          <p class="small" style="margin-top:14px">
+            Tip: if you want a map embed, tell me your exact city/address and I’ll add it properly.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="brand"><span class="logo"></span><span>WATEC Industry</span></div>
+      <div class="links"><a href="about.html">About</a><a href="services.html">Services</a></div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
